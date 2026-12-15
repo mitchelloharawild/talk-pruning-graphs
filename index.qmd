@@ -12,6 +12,14 @@ format:
 filters:
   - custom-callouts
 callout-appearance: simple
+pagetitle: "Feature based graph pruning for improved forecast reconciliation"
+date: 2024-07-03
+author: "Mitchell O'Hara-Wild"
+citation:
+  event-title: "ISF 2024"
+  event-place: "Dijon, France"
+slides-hub:
+  slug: pruning-graphs
 ---
 
 ```{r}
