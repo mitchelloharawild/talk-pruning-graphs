@@ -18,6 +18,7 @@ author: "Mitchell O'Hara-Wild"
 citation:
   event-title: "ISF 2024"
   event-place: "Dijon, France"
+image: preview.jpg
 slides-hub:
   slug: pruning-graphs
   video: https://www.youtube.com/watch?v=gLeoYWdQROg
