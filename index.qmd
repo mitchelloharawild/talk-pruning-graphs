@@ -19,7 +19,8 @@ citation:
   event-title: "ISF 2024"
   event-place: "Dijon, France"
 image: preview.jpg
-slides-hub:
+hub:
+  repo: mitchelloharawild/slides
   slug: pruning-graphs
   video: https://www.youtube.com/watch?v=gLeoYWdQROg
 ---
