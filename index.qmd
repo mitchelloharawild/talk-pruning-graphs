@@ -20,6 +20,7 @@ citation:
   event-place: "Dijon, France"
 slides-hub:
   slug: pruning-graphs
+  video: https://www.youtube.com/watch?v=gLeoYWdQROg
 ---
 
 ```{r}
